@@ -9,17 +9,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Amanda Jeniffer Rubio de Morais
+- Matricula: 917343
+- Proposta de projeto escolhida: 2. Lugares e Experiências	Lugar	Atividades / Eventos / Visitações	Museu e exposições, cidade e atrações, parques e trilhas
+- Breve descrição sobre seu projeto: Meu projeto é um site de uma agência de ecoturismo focada em passeios turisticos na natureza e principalmente para cachoeiras. São passeios de dois dias ou expedições de ate 12 dias. 
 
 
 ## Print do(s) wireframe(s) criado
 > Sugestão, use o Excalidraw para isso. Utilize esse [template básico](https://excalidraw.com/#json=LU-8hwcQEwzk11FwO8Opo,qPU9K6cNUEzlXzwOuKMIlQ) para você começar.
 
 
-<<  COLOQUE A IMAGEM AQUI >>
+![WireFrame](img/wireframe.png)
 
 
 ## Print da home-page criada
