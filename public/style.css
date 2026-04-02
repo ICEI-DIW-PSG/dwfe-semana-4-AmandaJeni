@@ -1,3 +1,155 @@
-body {
-    background-color: aquamarine;
+ body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+     background: #f0f0f0;
+ }
+
+ /* HEADER */
+ header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     background-color: #333;
+     height: 50px;
+ }
+
+ .right {
+     display: flex;
+     align-items: center;
+     gap: 15px;
+ }
+
+ .right input {
+     padding: 8px;
+     border-radius: 10px;
+     border: none;
+ }
+
+ header img {
+     height: 40px;
+ }
+
+ #button-search {
+     padding: 8px 12px;
+     border: none;
+     background: #555;
+     border-radius: 8px;
+     cursor: pointer;
+     margin-right: 10px;
+ }
+
+ #button-search img {
+     width: 20px;
+     height: 15px;
+
+ }
+
+ .button-login {
+     padding: 8px 12px;
+     border: none;
+     border-radius: 8px;
+     background: #555;
+     color: white;
+     cursor: pointer;
+     font-size: 14px;
+     transition: 0.3s;
+     margin-right: 10px;
+ }
+
+ .button-login:hover {
+     background: #777;
+ }
+
+ nav {
+     background: #555;
+     padding: 10px;
+     display: flex;
+     gap: 10px;
+     justify-content: center;
+ }
+
+ nav a {
+     background: #777;
+     color: white;
+     padding: 8px 12px;
+     border-radius: 5px;
+     text-decoration: none;
+ }
+
+ /* carrossel */
+ .banner {
+     display: grid;
+     grid-template-columns: 1fr 2fr 1fr;
+     gap: 10px;
+     padding: 20px;
+ }
+
+ .banner img {
+     width: 100%;
+     height: 250px;
+     object-fit: cover;
+ }
+
+ /* MAIN */
+ main {
+     padding: 20px;
+     text-align: center;
+ }
+
+ 
+ .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
 }
+
+.card {
+    position: relative;
+    width: 500px;
+    height: 200px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+/* imagem ocupa tudo */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* camada escura*/
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.3);
+}
+
+/* texto */
+.card h3 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    font-size: 22px;
+    z-index: 1;
+    margin: 0;
+}
+
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+ /* FOOTER */
+ footer {
+     background: #333;
+     color: white;
+     text-align: center;
+     padding: 15px;
+     margin-top: 20px;
+ }
