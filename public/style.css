@@ -1,7 +1,8 @@
  body {
      margin: 0;
      font-family: Arial, sans-serif;
-     background: #f0f0f0;
+     /*background: #f0f0f0;*/
+    background-color: white;
  }
 
  /* HEADER */
@@ -9,7 +10,7 @@
      display: flex;
      justify-content: space-between;
      align-items: center;
-     background-color: #333;
+     background-color: #FF8006;
      height: 50px;
  }
 
@@ -32,7 +33,7 @@
  #button-search {
      padding: 8px 12px;
      border: none;
-     background: #555;
+     background: #F19601;
      border-radius: 8px;
      cursor: pointer;
      margin-right: 10px;
@@ -48,7 +49,7 @@
      padding: 8px 12px;
      border: none;
      border-radius: 8px;
-     background: #555;
+     background: #F19601;
      color: white;
      cursor: pointer;
      font-size: 14px;
@@ -60,16 +61,21 @@
      background: #777;
  }
 
+
+ /*barra de menu*/
  nav {
-     background: #555;
+     background: #FF8006;
      padding: 10px;
      display: flex;
      gap: 10px;
      justify-content: center;
+       margin: 0; 
  }
 
+
+/*texto do menu*/
  nav a {
-     background: #777;
+     background: #F19601;
      color: white;
      padding: 8px 12px;
      border-radius: 5px;
@@ -78,39 +84,96 @@
 
  /* carrossel */
  .banner {
-     display: grid;
-     grid-template-columns: 1fr 2fr 1fr;
-     gap: 10px;
-     padding: 20px;
- }
+    position: relative;
+    width: 100%;
+    /*max-width: 1200px;*/
+    height: 900px;
+    margin: 0 auto 40px auto;
+    overflow: hidden;
+}
 
- .banner img {
-     width: 100%;
-     height: 250px;
-     object-fit: cover;
- }
+/* esconde os radios */
+.banner input {
+    display: none;
+}
 
+/* container das imagens */
+.slides {
+    display: flex;
+    width: 300%;
+    height: 100%; 
+    transition: 0.5s;
+}
+
+/* imagens */
+.slides img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center ; /*  ajusta o corte */
+}
+
+/* movimentação */
+#slide1:checked ~ .slides {
+    margin-left: 0;
+}
+
+#slide2:checked ~ .slides {
+    margin-left: -100%;
+}
+
+#slide3:checked ~ .slides {
+    margin-left: -200%;
+}
+
+/* bolinhas */
+.navigation {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.navigation label {
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.navigation label:hover {
+    opacity: 1;
+}
  /* MAIN */
- main {
-     padding: 20px;
-     text-align: center;
- }
-
+main {
+    display: block;
+    padding: 40px 20px;
+}
+ 
+main h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
  
  .cards {
     display: flex;
     justify-content: center;
-    gap: 30px;
-    padding: 40px;
+    gap: 20px;
+    flex-wrap: wrap; /*  IMPORTANTE */
 }
+
 
 .card {
     position: relative;
-    width: 500px;
-    height: 200px;
+    width: 100%;
+    max-width: 400px; /* controla o tamanho */
+    height: 180px;
     border-radius: 20px;
     overflow: hidden;
-    cursor: pointer;
 }
 
 /* imagem ocupa tudo */
@@ -123,15 +186,15 @@
 
 /* camada escura*/
 .card::after {
-    content: "";
-    position: absolute;
+     content: "";
+    position: absolute; 
     inset: 0;
     background: rgba(0,0,0,0.3);
 }
 
 /* texto */
 .card h3 {
-    position: absolute;
+    position: absolute; 
     top: 20px;
     left: 20px;
     color: white;

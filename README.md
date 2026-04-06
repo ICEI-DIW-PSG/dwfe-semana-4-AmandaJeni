@@ -24,4 +24,5 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![tela](img/tela1.png)
+![tela](img/tela2.png)
