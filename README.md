@@ -19,10 +19,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 > Sugestão, use o Excalidraw para isso. Utilize esse [template básico](https://excalidraw.com/#json=LU-8hwcQEwzk11FwO8Opo,qPU9K6cNUEzlXzwOuKMIlQ) para você começar.
 
 
-![WireFrame](img/wireframe.png)
+![WireFrame](public/img/wireframe.png)
 
 
 ## Print da home-page criada
 
-![tela](img/tela1.png)
-![tela](img/tela2.png)
+![tela](public/img/tela1.png)
+![tela](public/img/tela2.png)
